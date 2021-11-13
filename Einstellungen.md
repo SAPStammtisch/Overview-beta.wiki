@@ -12,5 +12,5 @@
 
 ## weitere Seiten anlegen
 
-- create a new file called /about/contact-us.md, the file will be available at https://<user>.github.io/<repository>/about/contact-us.html
+- create a new file called /about/contact-us.md, the file will be available at https://sapstammtisch.github.io/Overview-beta/about/contact-us.html  
 Quelle: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
