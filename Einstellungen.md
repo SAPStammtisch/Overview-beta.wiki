@@ -16,6 +16,10 @@
 Quelle: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 - add some more files coming with used layout, all located in docs folder
 
+## Update 17.11
+
+- switching back to a simple file index.md and theme dinky
+
 > Remark: all used files must start with a choosen layout
   Format:
   ```yaml
