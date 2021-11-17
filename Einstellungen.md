@@ -16,10 +16,6 @@
 Quelle: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 - add some more files coming with used layout, all located in docs folder
 
-## Update 17.11
-
-- switching back to a simple file index.md and theme dinky
-
 > Remark: all used files must start with a choosen layout
   Format:
   ```yaml
@@ -35,3 +31,6 @@ Source: [https://github.com/pages-themes/leap-day](https://github.com/pages-them
 Set up own links to sub-pages  
 Change backgroud colour in header  
 
+## Update 17.11
+
+- switching back to a simple file index.md and theme dinky
